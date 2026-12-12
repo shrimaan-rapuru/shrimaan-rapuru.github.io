@@ -179,6 +179,7 @@
       .building-grid, .ecg-grid, .tracks { grid-template-columns: 1fr; }
       .shaped-grid { grid-template-columns: 1fr !important; }
       .hrv-grid { grid-template-columns: repeat(2,1fr) !important; }
+      .research-grid { grid-template-columns: 1fr !important; }
     }
   </style>
 </head>
@@ -189,6 +190,7 @@
   <a href="#" class="nav-name">Shrimaan Rapuru</a>
   <ul class="nav-links">
     <li><a href="#research">Research</a></li>
+    <li><a href="#education">Education</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -204,7 +206,7 @@
 
     <div class="mission">
       <p>I build intelligent systems that bridge software, hardware, and real-world decision making.</p>
-      <p>My work focuses on AI, embedded systems, automation, and human-centered engineering.</p>
+      <p>My work focuses on electrical engineering, embedded systems, biosensing, and human-centered engineering.</p>
     </div>
 
     <a href="#research" class="btn">View Featured Research</a>
@@ -220,12 +222,12 @@
       <div class="building-card">
         <div class="building-label"><span class="building-dot"></span>Active</div>
         <div class="building-title">ECG Biosensor System</div>
-        <div class="building-desc">Real-time cardiac signal acquisition, filtering, and HRV analysis using low-cost hardware.</div>
+        <div class="building-desc">Real-time cardiac signal acquisition, filtering, and HRV analysis on low-cost hardware. Pilot study published August 2026; custom PCB designed for the next phase.</div>
       </div>
       <div class="building-card">
         <div class="building-label"><span class="building-dot"></span>Active</div>
         <div class="building-title">Explainable AI Career Tools</div>
-        <div class="building-desc">Expanding the AI Job Predictor with deeper explainability and updated labor-market data.</div>
+        <div class="building-desc">Expanding the AI Job Predictor's explainability and its Bureau of Labor Statistics employment data.</div>
       </div>
       <div class="building-card">
         <div class="building-label"><span class="building-dot"></span>Exploring</div>
@@ -243,6 +245,7 @@
       <span class="interest-pill">Machine Learning</span>
       <span class="interest-pill">Human-Centered AI</span>
       <span class="interest-pill">Biosensing</span>
+      <span class="interest-pill">PCB Design</span>
       <span class="interest-pill">Data Pipelines</span>
       <span class="interest-pill">Explainable AI</span>
     </div>
@@ -254,25 +257,25 @@
   <div class="inner">
     <div class="eyebrow">Featured Research</div>
     <div class="section-title">Real-Time ECG Biosensing & Signal Analysis</div>
-    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating low-cost biosensing — how much useful signal quality can about $20 of open-source hardware deliver for heart-rate and HRV analysis? In resting trials the pipeline isolated PQRST waves, detected R-peaks automatically, and produced standard HRV metrics. It is a research prototype, not a diagnostic device.</p>
+    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating low-cost biosensing — can $90.78 of consumer-grade hardware produce physiologically meaningful cardiac metrics through careful signal processing? I built a real-time ECG pipeline around an AD8232 front end and an Arduino, ran a pilot study of 30 resting trials with 6 adults, and compared heart rate against an Apple Watch Series 8. The results, including where the system fell short, are published as a first-author paper. It is a research platform, not a diagnostic device.</p>
 
     <!-- HRV METRICS CALLOUT -->
     <div class="hrv-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e5e5e5;border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;margin-bottom:1.75rem;">
       <div style="background:#fff;padding:1rem;text-align:center;">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">89.5</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">BPM</div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">96.3%</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Mean R-peak accuracy</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">17.63</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">SDNN (ms)</div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">9.3%</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Overall HR error vs. Apple Watch</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">23.65</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">RMSSD (ms)</div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">30</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Trials</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">42</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Peaks Detected</div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">6</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Subjects</div>
       </div>
     </div>
 
@@ -295,11 +298,11 @@
       <div class="ecg-info">
         <div>
           <div class="ecg-info-label">Hardware</div>
-          <div class="ecg-info-val">SparkFun <code>AD8232</code> ECG Sensor + Arduino Uno R4 Minima · 533Hz sampling rate</div>
+          <div class="ecg-info-val">SparkFun <code>AD8232</code> analog front end + Arduino Uno R4 Minima · 533Hz sampling · $90.78 total hardware cost · Custom 2-layer PCB (KiCad, Rev A) designed to replace the breadboard in Phase 2</div>
         </div>
         <div>
           <div class="ecg-info-label">Algorithms</div>
-          <div class="ecg-info-val">Butterworth bandpass filter (0.5–40Hz) · Automated R-peak detection · PQRST wave isolation · HRV analysis (SDNN, RMSSD)</div>
+          <div class="ecg-info-val">4th-order Butterworth bandpass (0.5–40Hz) · 60Hz IIR notch · Automated R-peak detection · PQRST wave isolation · HRV analysis (SDNN, RMSSD)</div>
         </div>
         <div>
           <div class="ecg-info-label">Stack</div>
@@ -309,19 +312,19 @@
         </div>
         <div>
           <div class="ecg-info-label">Results</div>
-          <div class="ecg-info-val">BPM: 89.5 · SDNN: 17.63ms · RMSSD: 23.65ms · 42 peaks detected (resting trial 3) · PQRST waves visible after filtering</div>
+          <div class="ecg-info-val">96.3% mean R-peak detection accuracy (range 89.4–100%, 5 trials) with visible PQRST morphology · Heart rate vs. Apple Watch Series 8 (25 paired readings, 5 subjects): 9.3% MAPE overall, r = 0.76 · Below 4.5% MAPE in the higher-heart-rate subgroup, above 16% in the lower-rate subgroup. Example resting trial: 89.5 BPM, SDNN 17.63ms, RMSSD 23.65ms.</div>
         </div>
         <div>
           <div class="ecg-info-label">Limitations</div>
-          <div class="ecg-info-val">Short single-subject trials. R-peak detection was less reliable at lower heart rates, and results have not yet been validated against a reference ECG.</div>
+          <div class="ecg-info-val">Small pilot study (6 adults). A pronounced heart-rate-dependent bias made readings less accurate at lower heart rates, which motivates adaptive threshold calibration next. Breadboard motion artifacts degraded post-exercise recordings. The Apple Watch (optical PPG) is a consumer reference, not a clinical ECG.</div>
         </div>
         <div>
           <div class="ecg-info-label">Target</div>
           <div class="ecg-info-val">Lowering the barrier to medical diagnostics in resource-limited environments.</div>
         </div>
         <div>
-          <div class="ecg-info-label">Status</div>
-          <div class="ecg-info-val">Prototype built Summer 2026 · refinement and validation ongoing</div>
+          <div class="ecg-info-label">Publication</div>
+          <div class="ecg-info-val">First author · <em>Development of a Low-Cost Real-Time ECG Platform: Signal Processing and Multi-Subject Validation</em> · Oxford Journal of Student Scholarship, Vol. 10, No. 3, August 2026 · <a href="https://www.oxfordjss.org" target="_blank" style="color:#2d5a8e;">oxfordjss.org</a></div>
         </div>
       </div>
     </div>
@@ -379,6 +382,29 @@ peaks, _ = find_peaks(filtered,
   </div>
 </div>
 
+<!-- MORE RESEARCH -->
+<div class="section-wrap">
+  <div class="inner">
+    <div class="eyebrow">More Research</div>
+    <div class="research-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+      <div class="track">
+        <div class="track-title">Graphene Fabrication & Characterization</div>
+        <div class="track-focus">Draelos Research Scholar · Joint School of Nanoscience & Nanoengineering · Grade 12</div>
+        <div class="track-items">
+          Produced graphene flakes by preparing SiO₂/Si substrates, mechanically exfoliating graphite, and identifying viable samples with optical microscopy. Measured nanoscale thickness with atomic force microscopy and used Raman G/2D peak analysis to distinguish graphene layers, with an eye toward semiconductor and computing-hardware applications.
+        </div>
+      </div>
+      <div class="track">
+        <div class="track-title">Synthetic Bacteriophage Genome Engineering</div>
+        <div class="track-focus">Research Intern · NC A&T Applied Science & Technology Lab · Grades 11–12</div>
+        <div class="track-items">
+          Investigating synthetic engineering of bacteriophage genomes to study phage-host interactions and targeted genome modification. Construct, analyze, and validate genomes using PCR, gel electrophoresis, and Gibson Assembly, working with faculty and graduate researchers on procedures, data interpretation, and lab documentation.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- WHAT SHAPED ME -->
 <div class="section-wrap">
   <div class="inner">
@@ -401,6 +427,29 @@ peaks, _ = find_peaks(filtered,
   </div>
 </div>
 
+<!-- EDUCATION -->
+<div class="section-wrap" id="education">
+  <div class="inner">
+    <div class="eyebrow">Education</div>
+    <div class="section-title">The Early College at Guilford</div>
+    <p style="font-size:0.88rem;color:#555;margin-bottom:1.25rem;">Class of 2027 · AP and dual-enrollment coursework through university-level mathematics and physics.</p>
+    <div class="research-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+      <div class="track">
+        <div class="track-title">Advanced Coursework</div>
+        <div class="track-items">Calculus III · Linear Algebra · Discrete Mathematics · Classical & Modern Physics · Chemical Principles I & II · Elementary Statistics · AP Calculus BC</div>
+      </div>
+      <div class="track">
+        <div class="track-title">Honors</div>
+        <div class="track-items">National Merit Commended Student · AP Scholar with Distinction · Guilford College Dean's List · College Board National Recognition Program · Junior Marshal · FTC NC State Championship Qualifier · MATHCOUNTS NC State Qualifier</div>
+      </div>
+    </div>
+    <div class="eyebrow" style="margin:1.25rem 0 0.5rem;">Technical Skills</div>
+    <div class="stack-pills">
+      <span class="stack-pill">Python</span><span class="stack-pill">MATLAB</span><span class="stack-pill">Signal Processing</span><span class="stack-pill">KiCad</span><span class="stack-pill">Altium Designer</span><span class="stack-pill">Arduino</span><span class="stack-pill">Git</span><span class="stack-pill">Atomic Force Microscopy</span><span class="stack-pill">Raman Spectroscopy</span>
+    </div>
+  </div>
+</div>
+
 <!-- EXPERIENCE TRACKS -->
 <div class="section-wrap" id="experience">
   <div class="inner">
@@ -412,6 +461,7 @@ peaks, _ = find_peaks(filtered,
         <div class="track-title">Engineering & Research</div>
         <div class="track-focus">Embedded systems, signal processing, predictive modeling.</div>
         <div class="track-items">
+          Draelos Research Scholar @ JSNN — Graphene Characterization<br>
           Research Intern @ NC A&T — Bacteriophage Genome Engineering<br>
           Software Intern @ ThinkNeuro<br>
           FTC Robotics — Hardware & Controls Lead · NC State Qualifier
@@ -452,11 +502,11 @@ peaks, _ = find_peaks(filtered,
         <span class="project-title">US AI Job Impact Predictor</span>
         <a href="ai-predictor.html" class="project-link">View project →</a>
       </div>
-      <p class="project-desc">Web app classifying 700+ US occupations by AI automation risk, with explainability, career comparison, and skill recommendations.</p>
+      <p class="project-desc">Web app classifying 702 US occupations by AI automation risk using automation-risk models and Bureau of Labor Statistics employment data, with explainability, career comparison, and skill recommendations.</p>
       <div class="arch" style="margin:0.75rem 0;">
         <div class="arch-label">Architecture</div>
         <div class="arch-flow">
-          <div class="arch-node">Kaggle Dataset</div>
+          <div class="arch-node">Kaggle + BLS Data</div>
           <div class="arch-arrow">→</div>
           <div class="arch-node">Pandas Pipeline</div>
           <div class="arch-arrow">→</div>
