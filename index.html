@@ -62,7 +62,7 @@
     /* BUTTONS */
     .btn { display: inline-block; background: #1a1a1a; color: #fff; font-size: 0.85rem; font-weight: 500; padding: 0.55rem 1.3rem; border-radius: 4px; text-decoration: none; transition: background 0.15s; margin-right: 0.6rem; margin-bottom: 0.5rem; }
     .btn:hover { background: #333; }
-    .btn-outline { display: inline-block; background: transparent; color: #1a1a1a; font-size: 0.85rem; font-weight: 500; padding: 0.55rem 1.3rem; border-radius: 4px; border: 1px solid #ccc; text-decoration: none; transition: border-color 0.15s; margin-bottom: 0.5rem; }
+    .btn-outline { display: inline-block; background: transparent; color: #1a1a1a; font-size: 0.85rem; font-weight: 500; padding: 0.55rem 1.3rem; border-radius: 4px; border: 1px solid #ccc; text-decoration: none; transition: border-color 0.15s; margin-right: 0.6rem; margin-bottom: 0.5rem; }
     .btn-outline:hover { border-color: #1a1a1a; }
 
     /* ── HERO ── */
@@ -173,7 +173,7 @@
     footer { background: #fff; border-top: 1px solid #e5e5e5; padding: 1.5rem 2rem; text-align: center; font-size: 0.78rem; color: #6b6b6b; }
 
     @media (max-width: 700px) {
-      nav { padding: 1rem 1.25rem; } .nav-links { gap: 1rem; }
+      nav { padding: 1rem 1.25rem; flex-wrap: wrap; gap: 0.5rem; } .nav-links { gap: 0.9rem; flex-wrap: wrap; }
       .inner { padding: 0 1.25rem; }
       .hero h1 { font-size: 2rem; }
       .building-grid, .ecg-grid, .tracks { grid-template-columns: 1fr; }
@@ -194,6 +194,7 @@
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><a href="resume.pdf" target="_blank">Résumé</a></li>
   </ul>
 </nav>
 
@@ -211,6 +212,7 @@
 
     <a href="#research" class="btn">View Featured Research</a>
     <a href="#contact" class="btn-outline">Get in Touch</a>
+    <a href="resume.pdf" target="_blank" class="btn-outline">Résumé (PDF)</a>
   </div>
 </div>
 
@@ -560,6 +562,7 @@ peaks, _ = find_peaks(filtered,
       <a href="https://linkedin.com/in/shrimaan-rapuru-439689329" target="_blank">💼 linkedin.com/in/shrimaan-rapuru-439689329</a>
       <a href="https://github.com/shrimaan-rapuru" target="_blank">🖥️ github.com/shrimaan-rapuru</a>
       <a href="https://share.streamlit.io/user/shrimaan-rapuru" target="_blank">🚀 Streamlit Apps</a>
+      <a href="resume.pdf" target="_blank">📄 Résumé (PDF)</a>
     </div>
   </div>
 </div>
