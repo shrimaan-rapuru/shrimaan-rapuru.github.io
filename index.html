@@ -261,7 +261,7 @@
   <div class="inner">
     <div class="eyebrow">Featured Research</div>
     <div class="section-title">Real-Time ECG Biosensing & Signal Analysis</div>
-    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating low-cost biosensing — can $90.78 of consumer-grade hardware produce physiologically meaningful cardiac metrics through careful signal processing? I built a real-time ECG pipeline around an AD8232 front end and an Arduino, ran a pilot study of 30 resting trials with 6 adults, and compared heart rate against an Apple Watch Series 8. The results, including where the system fell short, are published as a first-author paper. It is a research platform, not a diagnostic device.</p>
+    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating low-cost biosensing — can low-cost hardware ($90.78 in total) produce reliable ECG signals for heart-rate and HRV analysis? I built a real-time ECG pipeline around an AD8232 front end and an Arduino, ran a pilot study of 30 resting trials with 6 adults, and compared heart rate against an Apple Watch Series 8. The results, including where the system fell short, are published as a first-author paper. It is a research platform, not a diagnostic device.</p>
 
     <!-- HRV METRICS CALLOUT -->
     <div class="hrv-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e5e5e5;border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;margin-bottom:1.75rem;">
@@ -287,15 +287,15 @@
       <!-- Real graphs -->
       <div style="display:flex;flex-direction:column;gap:1rem;">
         <div>
-          <img src="raw_vs_filtered_3.jpg" alt="Raw vs Filtered ECG Signal — Resting Trial 3" width="1400" height="800" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
+          <a href="raw_vs_filtered_3.jpg" target="_blank" title="Open full-size graph"><img src="raw_vs_filtered_3.jpg" alt="Raw vs Filtered ECG Signal — Resting Trial 3" width="1400" height="800" loading="lazy" style="height:auto;width:100%;border-radius:8px;border:1px solid #e5e5e5;"></a>
           <p style="font-size:0.72rem;color: #6b6b6b;margin-top:0.4rem;line-height:1.6;">Real-time ECG signal captured using SparkFun AD8232 and Arduino Uno R4 Minima at 533Hz. Signal processed through a Butterworth bandpass filter (0.5–40Hz) with automated R-peak detection. Resting heart rate: ~89 BPM.</p>
         </div>
         <div>
-          <img src="ecg_filtered_peaks.jpg" alt="Filtered ECG with R-Peak Detection" width="1400" height="500" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
+          <a href="ecg_filtered_peaks.jpg" target="_blank" title="Open full-size graph"><img src="ecg_filtered_peaks.jpg" alt="Filtered ECG with R-Peak Detection" width="1400" height="500" loading="lazy" style="height:auto;width:100%;border-radius:8px;border:1px solid #e5e5e5;"></a>
         </div>
         <div>
-          <img src="pqrst_wave.jpg" alt="PQRST Wave Analysis — Single Heartbeat" width="1400" height="810" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
-          <p style="font-size:0.72rem;color: #6b6b6b;margin-top:0.4rem;line-height:1.6;">Single heartbeat PQRST wave analysis. P-wave (atrial depolarization), QRS complex (ventricular depolarization), and T-wave (ventricular repolarization) are visible after filtering, showing the signal quality the 533Hz pipeline achieves at rest.</p>
+          <a href="pqrst_wave.jpg" target="_blank" title="Open full-size graph"><img src="pqrst_wave.jpg" alt="PQRST Wave Analysis — Single Heartbeat" width="1400" height="810" loading="lazy" style="height:auto;width:100%;border-radius:8px;border:1px solid #e5e5e5;"></a>
+          <p style="font-size:0.72rem;color: #6b6b6b;margin-top:0.4rem;line-height:1.6;">Single heartbeat PQRST wave analysis. P-wave (atrial depolarization), QRS complex (ventricular depolarization), and T-wave (ventricular repolarization) are visible in this filtered resting recording (Subject 2, Trial 3).</p>
         </div>
       </div>
 
@@ -316,7 +316,7 @@
         </div>
         <div>
           <div class="ecg-info-label">Results</div>
-          <div class="ecg-info-val">96.3% mean R-peak detection accuracy (range 89.4–100%, 5 trials) with visible PQRST morphology · Heart rate vs. Apple Watch Series 8 (25 paired readings, 5 subjects): 9.3% MAPE overall, r = 0.76 · Below 4.5% MAPE in the higher-heart-rate subgroup, above 16% in the lower-rate subgroup. Example resting trial: 89.5 BPM, SDNN 17.63ms, RMSSD 23.65ms.</div>
+          <div class="ecg-info-val">96.3% mean R-peak detection accuracy (range 89.4–100%, 5 trials) with PQRST features visible in selected recordings · Heart rate vs. Apple Watch Series 8 (25 paired readings, 5 subjects): 9.3% MAPE overall, r = 0.76 · Below 4.5% MAPE in the higher-heart-rate subgroup, above 16% in the lower-rate subgroup. Example resting trial: 89.5 BPM, SDNN 17.63ms, RMSSD 23.65ms.</div>
         </div>
         <div>
           <div class="ecg-info-label">Limitations</div>
@@ -484,12 +484,12 @@ peaks, _ = find_peaks(filtered,
       </div>
       <div class="track">
         <div class="track-icon">💊</div>
-        <div class="track-title">Healthcare Experience</div>
+        <div class="track-title">Healthcare &amp; Pharmacy</div>
         <div class="track-focus">Pharmacy operations, healthcare systems.</div>
         <div class="track-items">
           NC Board Certified Pharmacy Technician @ CVS<br>
           High-volume retail pharmacy — medication fulfillment<br>
-          Hands-on exposure to pharmacy and healthcare workflows
+          Hands-on experience with pharmacy workflows
         </div>
       </div>
     </div>
