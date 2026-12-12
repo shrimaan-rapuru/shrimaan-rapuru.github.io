@@ -2,7 +2,7 @@
 
 > *Building systems that work for people — not just in theory.*
 
-I'm a junior at **The Early College at Guilford** (4.0 GPA · 8 AP 5s) interested in embedded systems, signal processing, and software that fits the communities it serves. Currently a research intern at NC A&T's Applied Science & Technology Lab.
+I'm a senior at **The Early College at Guilford** (4.0 GPA · 8 AP 5s) interested in electrical engineering, embedded systems, signal processing, and software that fits the communities it serves. Currently a research intern at NC A&T's Applied Science & Technology Lab.
 
 ---
 
@@ -12,14 +12,14 @@ I'm a junior at **The Early College at Guilford** (4.0 GPA · 8 AP 5s) intereste
 |--------|-------------|-------|
 | [US AI Job Impact Predictor](https://us-ai-job-impact-predictor.streamlit.app/) | Classifies 700+ US occupations by AI automation risk with explainability, career comparison, and skill recommendations | Python · Streamlit · Plotly |
 | [ODM Volunteer Scheduling Platform](https://scheduling-platform.streamlit.app/) | Full-stack scheduling app built for a nonprofit — dashboard, calendar, roster management, push notifications | Python · Streamlit |
-| [ECG Biosensor & Signal Analyzer](https://ecg-biosensor.streamlit.app/) | *(Coming Summer 2026)* Custom ECG biosensor + ML-based anomaly detection and real-time signal dashboard | Python · Embedded · ML |
+| [ECG Biosensor & Signal Analyzer](https://ecg-biosensor.streamlit.app/) | Low-cost ECG biosensor (AD8232 + Arduino) with filtering, R-peak detection, and HRV analysis | Python · Embedded · ML |
 
 ---
 
 ## 🔬 What I'm Working On
 
 - **Research** — Synthetic bacteriophage genome engineering at NC A&T (PCR, Gel Electrophoresis, Gibson Assembly)
-- **Building** — ECG biosensor circuit with ML signal analysis pipeline
+- **Building** — ECG biosensor with a signal-processing and HRV analysis pipeline
 - **Leading** — Volunteer meal coordination for 75–100 homeless residents weekly at Open Door Ministries
 
 ---

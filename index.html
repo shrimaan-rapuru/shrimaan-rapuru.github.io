@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shrimaan Rapuru</title>
+  <title>Shrimaan Rapuru — Electrical Engineering, Embedded Systems & Biosensing</title>
+  <meta name="description" content="Shrimaan Rapuru builds low-cost biosensing, embedded, and data systems — including a real-time ECG biosensor with HRV analysis, an AI job-impact predictor, and a nonprofit scheduling tool.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shrimaan Rapuru">
+  <meta property="og:description" content="Electrical engineering, embedded systems, and computational healthcare projects — featuring a real-time ECG biosensor.">
+  <meta property="og:url" content="https://shrimaan-rapuru.github.io/">
+  <meta property="og:image" content="https://shrimaan-rapuru.github.io/raw_vs_filtered_3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1a1a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23fff' text-anchor='middle'%3ESR%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
   <style>
@@ -43,7 +51,7 @@
     .eyebrow {
       font-size: 0.7rem; font-weight: 600;
       letter-spacing: 0.14em; text-transform: uppercase;
-      color: #999; margin-bottom: 0.4rem;
+      color: #6b6b6b; margin-bottom: 0.4rem;
     }
     .section-title {
       font-family: 'Playfair Display', Georgia, serif;
@@ -102,13 +110,13 @@
     .signal-label { font-size: 0.62rem; color: #555; letter-spacing: 0.06em; margin-bottom: 0.2rem; }
 
     .ecg-info { display: flex; flex-direction: column; gap: 1rem; }
-    .ecg-info-label { font-size: 0.67rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #999; margin-bottom: 0.25rem; }
+    .ecg-info-label { font-size: 0.67rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 0.25rem; }
     .ecg-info-val { font-size: 0.85rem; color: #444; line-height: 1.65; }
     .ecg-info-val code { font-family: 'Courier New', monospace; font-size: 0.78rem; background: #f0f4f8; padding: 0.1rem 0.3rem; border-radius: 3px; color: #2d5a8e; }
 
     /* ARCHITECTURE DIAGRAM */
     .arch { background: #f8f9fa; border: 1px solid #e5e5e5; border-radius: 8px; padding: 1.25rem; margin: 1.5rem 0; }
-    .arch-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #999; margin-bottom: 0.75rem; }
+    .arch-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 0.75rem; }
     .arch-flow { display: flex; align-items: center; flex-wrap: wrap; gap: 0.4rem; }
     .arch-node {
       background: #fff; border: 1px solid #d8e2ec;
@@ -117,7 +125,7 @@
       white-space: nowrap;
     }
     .arch-node.highlight { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
-    .arch-arrow { font-size: 0.75rem; color: #aaa; }
+    .arch-arrow { font-size: 0.75rem; color: #6b6b6b; }
 
     /* TECH STACK PILLS */
     .stack-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
@@ -162,7 +170,7 @@
     .contact-links a { font-size: 0.88rem; color: #444; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; }
     .contact-links a:hover { color: #1a1a1a; }
 
-    footer { background: #fff; border-top: 1px solid #e5e5e5; padding: 1.5rem 2rem; text-align: center; font-size: 0.78rem; color: #aaa; }
+    footer { background: #fff; border-top: 1px solid #e5e5e5; padding: 1.5rem 2rem; text-align: center; font-size: 0.78rem; color: #6b6b6b; }
 
     @media (max-width: 700px) {
       nav { padding: 1rem 1.25rem; } .nav-links { gap: 1rem; }
@@ -170,6 +178,7 @@
       .hero h1 { font-size: 2rem; }
       .building-grid, .ecg-grid, .tracks { grid-template-columns: 1fr; }
       .shaped-grid { grid-template-columns: 1fr !important; }
+      .hrv-grid { grid-template-columns: repeat(2,1fr) !important; }
     }
   </style>
 </head>
@@ -216,7 +225,7 @@
       <div class="building-card">
         <div class="building-label"><span class="building-dot"></span>Active</div>
         <div class="building-title">Explainable AI Career Tools</div>
-        <div class="building-desc">Expanding the AI Job Predictor with SHAP-based explainability and live BLS data integration.</div>
+        <div class="building-desc">Expanding the AI Job Predictor with deeper explainability and updated labor-market data.</div>
       </div>
       <div class="building-card">
         <div class="building-label"><span class="building-dot"></span>Exploring</div>
@@ -233,7 +242,7 @@
       <span class="interest-pill">Signal Processing</span>
       <span class="interest-pill">Machine Learning</span>
       <span class="interest-pill">Human-Centered AI</span>
-      <span class="interest-pill">Biomedical Engineering</span>
+      <span class="interest-pill">Biosensing</span>
       <span class="interest-pill">Data Pipelines</span>
       <span class="interest-pill">Explainable AI</span>
     </div>
@@ -245,25 +254,25 @@
   <div class="inner">
     <div class="eyebrow">Featured Research</div>
     <div class="section-title">Real-Time ECG Biosensing & Signal Analysis</div>
-    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating Low-Cost Biosensing Fidelity — can $20 open-source components achieve clinical-grade diagnostic accuracy through math and code? Results show clean PQRST wave isolation, automated R-peak detection, and clinically meaningful HRV metrics.</p>
+    <p style="font-size:0.88rem;color:#555;margin-bottom:1.5rem;max-width:60ch;line-height:1.75;">Investigating low-cost biosensing — how much useful signal quality can about $20 of open-source hardware deliver for heart-rate and HRV analysis? In resting trials the pipeline isolated PQRST waves, detected R-peaks automatically, and produced standard HRV metrics. It is a research prototype, not a diagnostic device.</p>
 
     <!-- HRV METRICS CALLOUT -->
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e5e5e5;border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;margin-bottom:1.75rem;">
+    <div class="hrv-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e5e5e5;border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;margin-bottom:1.75rem;">
       <div style="background:#fff;padding:1rem;text-align:center;">
         <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">89.5</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#999;margin-top:0.2rem;">BPM</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">BPM</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
         <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">17.63</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#999;margin-top:0.2rem;">SDNN (ms)</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">SDNN (ms)</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
         <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">23.65</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#999;margin-top:0.2rem;">RMSSD (ms)</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">RMSSD (ms)</div>
       </div>
       <div style="background:#fff;padding:1rem;text-align:center;">
         <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.75rem;font-weight:600;color:#1a1a1a;">42</div>
-        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#999;margin-top:0.2rem;">Peaks Detected</div>
+        <div style="font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color: #6b6b6b;margin-top:0.2rem;">Peaks Detected</div>
       </div>
     </div>
 
@@ -271,15 +280,15 @@
       <!-- Real graphs -->
       <div style="display:flex;flex-direction:column;gap:1rem;">
         <div>
-          <img src="raw_vs_filtered_3.png" alt="Raw vs Filtered ECG Signal — Resting Trial 3" style="width:100%;border-radius:8px;border:1px solid #e5e5e5;">
-          <p style="font-size:0.72rem;color:#888;margin-top:0.4rem;line-height:1.6;">Real-time ECG signal captured using SparkFun AD8232 and Arduino Uno R4 Minima at 533Hz. Signal processed through a Butterworth bandpass filter (0.5–40Hz) with automated R-peak detection. Resting heart rate: ~89 BPM.</p>
+          <img src="raw_vs_filtered_3.jpg" alt="Raw vs Filtered ECG Signal — Resting Trial 3" width="1400" height="800" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
+          <p style="font-size:0.72rem;color: #6b6b6b;margin-top:0.4rem;line-height:1.6;">Real-time ECG signal captured using SparkFun AD8232 and Arduino Uno R4 Minima at 533Hz. Signal processed through a Butterworth bandpass filter (0.5–40Hz) with automated R-peak detection. Resting heart rate: ~89 BPM.</p>
         </div>
         <div>
-          <img src="ecg_filtered_peaks.png" alt="Filtered ECG with R-Peak Detection" style="width:100%;border-radius:8px;border:1px solid #e5e5e5;">
+          <img src="ecg_filtered_peaks.jpg" alt="Filtered ECG with R-Peak Detection" width="1400" height="500" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
         </div>
         <div>
-          <img src="pqrst_wave.png" alt="PQRST Wave Analysis — Single Heartbeat" style="width:100%;border-radius:8px;border:1px solid #e5e5e5;">
-          <p style="font-size:0.72rem;color:#888;margin-top:0.4rem;line-height:1.6;">Single heartbeat PQRST wave analysis. P-wave (atrial depolarization), QRS complex (ventricular depolarization), and T-wave (ventricular repolarization) are clearly isolated — confirming filter fidelity and signal resolution at 533Hz.</p>
+          <img src="pqrst_wave.jpg" alt="PQRST Wave Analysis — Single Heartbeat" width="1400" height="810" loading="lazy" style="height:auto;"width:100%;border-radius:8px;border:1px solid #e5e5e5;">
+          <p style="font-size:0.72rem;color: #6b6b6b;margin-top:0.4rem;line-height:1.6;">Single heartbeat PQRST wave analysis. P-wave (atrial depolarization), QRS complex (ventricular depolarization), and T-wave (ventricular repolarization) are visible after filtering, showing the signal quality the 533Hz pipeline achieves at rest.</p>
         </div>
       </div>
 
@@ -300,7 +309,11 @@
         </div>
         <div>
           <div class="ecg-info-label">Results</div>
-          <div class="ecg-info-val">BPM: 89.5 · SDNN: 17.63ms · RMSSD: 23.65ms · 42 peaks detected · Clean PQRST isolation confirmed</div>
+          <div class="ecg-info-val">BPM: 89.5 · SDNN: 17.63ms · RMSSD: 23.65ms · 42 peaks detected (resting trial 3) · PQRST waves visible after filtering</div>
+        </div>
+        <div>
+          <div class="ecg-info-label">Limitations</div>
+          <div class="ecg-info-val">Short single-subject trials. R-peak detection was less reliable at lower heart rates, and results have not yet been validated against a reference ECG.</div>
         </div>
         <div>
           <div class="ecg-info-label">Target</div>
@@ -308,7 +321,7 @@
         </div>
         <div>
           <div class="ecg-info-label">Status</div>
-          <div class="ecg-info-val">Active development · Summer 2026</div>
+          <div class="ecg-info-val">Prototype built Summer 2026 · refinement and validation ongoing</div>
         </div>
       </div>
     </div>
@@ -362,7 +375,7 @@ peaks, _ = find_peaks(filtered,
     </div>
 
     <a href="https://ecg-biosensor.streamlit.app/" target="_blank" class="btn">View Project Page</a>
-    <a href="https://github.com/shrimaan-rapuru" target="_blank" class="btn-outline">GitHub</a>
+    <a href="https://github.com/shrimaan-rapuru/ecg-biosensor" target="_blank" class="btn-outline">Code on GitHub</a>
   </div>
 </div>
 
@@ -416,12 +429,12 @@ peaks, _ = find_peaks(filtered,
       </div>
       <div class="track">
         <div class="track-icon">💊</div>
-        <div class="track-title">Clinical Practice</div>
+        <div class="track-title">Healthcare Experience</div>
         <div class="track-focus">Pharmacy operations, healthcare systems.</div>
         <div class="track-items">
           NC Board Certified Pharmacy Technician @ CVS<br>
           High-volume retail pharmacy — medication fulfillment<br>
-          Hands-on exposure to clinical workflows
+          Hands-on exposure to pharmacy and healthcare workflows
         </div>
       </div>
     </div>
@@ -491,7 +504,7 @@ peaks, _ = find_peaks(filtered,
   <div class="inner">
     <div class="eyebrow">Contact</div>
     <div class="section-title">Get in Touch</div>
-    <p class="contact-closing">I'm currently exploring opportunities in biomedical engineering, intelligent systems, and computational healthcare while continuing to develop projects that connect technology with meaningful real-world impact.</p>
+    <p class="contact-closing">I'm currently exploring opportunities in electrical engineering, embedded systems, and computational healthcare while continuing to develop projects that connect technology with meaningful real-world impact.</p>
     <div class="contact-links">
       <a href="mailto:srapuru@guilford.edu">📧 srapuru@guilford.edu</a>
       <a href="https://linkedin.com/in/shrimaan-rapuru-439689329" target="_blank">💼 linkedin.com/in/shrimaan-rapuru-439689329</a>
